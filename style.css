@@ -130,7 +130,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 56
 /* Expandable research */
 .toolbar { display: flex; gap: 8px; margin-bottom: 14px; }
 .project { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 10px; }
-.project summary { list-style: none; cursor: pointer; padding: 14px 44px 14px 18px; position: relative; }
+.project summary { list-style: none; cursor: pointer; padding: 14px 44px 14px 18px; position: relative; display: flex; align-items: center; gap: 14px; }
 .project summary::-webkit-details-marker { display: none; }
 .project summary::after { content: "▾"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); color: var(--muted); transition: transform .15s; }
 .project[open] summary::after { transform: translateY(-50%) rotate(180deg); }
@@ -152,3 +152,6 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 56
 .logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; padding: 3px; }
 .logo img[src$="bu.png"] { object-fit: cover; padding: 0; }
 @media (max-width: 720px) { .tl li { grid-template-columns: 48px 1fr; } .tl time { grid-column: 2; } .tl li > span:last-child { grid-column: 2; } }
+
+.picon { flex: none; width: 40px; height: 40px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; }
+.picon svg { width: 22px; height: 22px; }
