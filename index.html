@@ -1,237 +1,237 @@
-<!DOCTYPE HTML>
-<html>
-
-<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  
-  <title>MiCA: An extended tool for microarray gene expression analysis</title>
-  <link rel="stylesheet" href="style/style.css" type="text/css" media="screen" />
-  <script type="text/javascript" src="style/accordian.pack.js"></script>
-<link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Irzam Sarfraz · PhD Candidate in Bioinformatics</title>
+  <meta name="description" content="Personal website of Irzam Sarfraz, PhD Candidate in Bioinformatics at Boston University, developing computational tools for single-cell and spatial genomics.">
+  <meta property="og:title" content="Irzam Sarfraz · PhD Candidate in Bioinformatics">
+  <meta property="og:description" content="Computational tools for single-cell and spatial genomics.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+<body>
 
-<body onload="new Accordian('basic-accordian',5,'header_highlight');">
-  <div id="logo"><h1>MiCA</h1></div>
-  <div id="basic-accordian" >
-    <div id="test-header" class="accordion_headings header_highlight">Home</div>
-    <div id="test-content">
-      <div class="accordion_child">
-        <h1>Microarray Analysis Tool</h1>
-        <p>MiCA is a fully integrated, interactive and streamlined Windows desktop-based environment for microarray gene expression analysis.
-        Typical tasks of gene expression analysis such as data fetching, editing/grouping, data pre-processing and differential gene expression are all implemented in an interactive and easy to use interface. A complete list of features currently available with the latest version of
-        MiCA can be viewed at the features tab.</p>
-        <ul>
-          <li>Latest Version: 1.12 (Updated 10/03/2020)</li>
-        </ul>
-		<h2>Screenshots</h2>
-    <a href="style/screen1.jpg"><img src="style/screen1s.jpg" alt="screenshot 1" /></a>
-    <a href="style/screen2.jpg"><img src="style/screen2s.jpg" alt="screenshot 2" /></a>
-    <a href="style/screen3.jpg"><img src="style/screen3s.jpg" alt="screenshot 3" /></a>
-    <a href="style/screen4.jpg"><img src="style/screen4s.jpg" alt="screenshot 4" /></a>
-    <a href="style/screen5.jpg"><img src="style/screen5s.jpg" alt="screenshot 5" /></a>
-    <a href="style/screen6.jpg"><img src="style/screen6s.jpg" alt="screenshot 6" /></a>
-	
-	
-			<h2>Versions</h2>
-		<h4>1.12</h4>
-        <ul>
-          <li>Fixed some bugs that caused the application to crash</li>
-          <li>Updated the installer that now includes R 3.4.4, Rtools35 and all required libraries in one package</li>
-		 
-        </ul>
+<header class="nav">
+  <a class="brand" href="#top">Irzam Sarfraz</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#talks">Talks</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+  </nav>
+</header>
 
-		<h4>1.1</h4>
-        <ul>
-          <li>Added limited support for Illumina microarray chips</li>
-          <li>Added ROBPCA</li>
-		  <li>Added mean-centring, ratio-a and ratio-g batch-effect correction methods</li>
-		  
+<main id="top">
 
-        </ul>
-        
-		<h4>1.0</h4>
-        <ul>
-          <li>Fixed UI elements</li>
-		            <li>Added GSVA</li>
-          <li>Updated gene set manager for use by GSVA</li>
-          <li>Added support for KEGG gene sets</li>
-          <li>Added heatmap for GSVA</li>
-
-        </ul>
-		<h4>0.9 (beta)</h4>
-        <ul>
-          <li>Intial release</li>
-        </ul>
-        
-        <h2>Known Issues:</h2>
-        <ul>
-                    <li>ROBPCA crashes when no attribute column is selected</li>
-                                        <li>Outlier removal does not find batches for adjustment if corrected for batch-effect before removal</li>
-                                        <li>BGX manifest file support needed for Illumina datasets</li>
-
-
-		            
-
-        </ul>
-        
-        <h2>How to install MiCA?</h2>
-        <ul>
-<li>Download MiCA_1_1_2_setup.exe and install</li>
-<li>Launch MiCA from desktop shortcut</li>
-<li><b>NOTE: Always run installer and application as administrator</b></li>
-        </ul>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/3T2q-XxwYww" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
+  <section class="hero" id="about">
+    <img class="avatar" src="assets/profile.jpg" alt="Portrait of Irzam Sarfraz"
+         onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 200%22%3E%3Crect width=%22200%22 height=%22200%22 fill=%22%23c9d6ea%22/%3E%3Ccircle cx=%22100%22 cy=%2280%22 r=%2236%22 fill=%22%23fff%22/%3E%3Cpath d=%22M30 190c6-44 42-62 70-62s64 18 70 62z%22 fill=%22%23fff%22/%3E%3C/svg%3E'">
+    <div>
+      <h1>Irzam Sarfraz</h1>
+      <p class="tagline">PhD Candidate in Bioinformatics · Boston University</p>
+      <p>
+        I'm a PhD Candidate in Bioinformatics at <a href="https://www.bu.edu/">Boston University</a>, expected to
+        graduate in August 2027. I develop and apply computational tools and methods to discover biological
+        insights from single-cell and spatial genomics data.
+      </p>
+      <p>
+        My work spans software infrastructure for single-cell analysis (<em>singleCellTK</em>,
+        <em>ExperimentSubset</em>), metadata standards for reproducible data (<em>MAMS</em>), and
+        interpretable methods for finding cell-identity markers. I also study the airway epithelium in
+        smokers with COPD and spatial co-expression programs in ultra-resolved spatial data.
+      </p>
+      <p class="links">
+        <a class="btn" href="assets/cv.pdf">CV (PDF)</a>
+        <a class="btn ghost" href="#contact">Contact</a>
+        <a class="btn ghost" href="https://github.com/irzamsarfraz">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/irzam-sarfraz-b1b34810b/">LinkedIn</a>
+      </p>
     </div>
-    <div id="test1-header" class="accordion_headings">Features</div>
-    <div id="test1-content">
-      <div class="accordion_child">
-<p>The set of features offered by MiCA eliminates the need to use any external input or application as all major tasks of microarray
-gene expression analysis can be accomplished from within the application.</p>
-<ul>
-  <li>Project Management with the separate directories</li>
-  <li>Browse GEO datasets by searching for appropriate terms</li>
-  <li>View characteristics for each GEO browser search result</li>
-  <li>Fetch phenotype data through GEO browser or directly by specifying a GEO series accession identifier</li>
-  <li>Fetch raw gene expression data</li>
-  <li>Edit phenotype data using advanced editor that allows grouping, comparisons, character removal and creation
-  of new attributes</li>
-  <li>Change attribute datatypes</li>
-  <li>Support for BrainArray custom CDF</li>
-  <li>Support for rma, gcrma, mas5, dchip & plier normalization methods with parameter customization</li>
-  <li>Support for batch-effect removal using combat, mean-centring, ratio-a and ratio-g</li>
-  <li>Store normalized expression sets to local storage for faster access during multiple startups</li>
-  <li>Widget to select active normalized expression set</li>
-  <li>Visualize data using interactive frequency histograms, intensity histograms, boxplots, PCA, ROBPCA, ma-plot, microarray pictures
-  RLE and NUSE plots</li>
-  <li>Identify and remove outlier with a single click through interactive visualizations</li>
-<li>Differential gene expression using multiple processing models</li>
-<li>Highly customizable linear models with support for confounding factors, interaction terms and surrogate variables
-</li>
-<li>Generalized linear models with support for confounding factors and surrogate variables</li>
-<li>Implementation of LIMMA to provide quick differential expression results</li>
-<li>Use surrogate variable analysis to capture un-indentified variation in the dataset (using manually specified
-number of surrogate variables or automatically selecting the significant variables)</li>
-<li>Support for Significance Analysis of Microarrays (SAM) for differential expression</li>
-<li>Support for gene set enrichment analysis using GSVA (visualize gene sets using heatmaps)</li>
-<li>Gene set manager to fetch KEGG gene sets or create/import custom gene sets</li>
-<li>Visualize results using differential gene lists, interactive heatmaps and class-based boxplots</li>
-<li>Compare gene lists from different studies</li>
-<li>Generate comprehensive PDF report</li>
-<li>Widget to view current CPU and memory usage</li>
-</ul>
-      </div>
-    </div>
-	
-    <div id="test2-header" class="accordion_headings">Contributors</div>
-    <div id="test2-content">
-      <div class="accordion_child">
-         <table style="width:100%; border-spacing:0;">
-          <tr><th>Irzam Sarfraz</th><th>Department of Computer Science (National Textile University)</th></tr>
-          <tr><td style="width:30%">		
-</td><td>Irzam Sarfraz completed his Bachelors in Computer Science from National Textile University in 2018 with special emphasis
-on the development of tools for Bioinformatics. He worked as a research intern at the Computational Genomics
-group at Lahore University of Management Sciences from 2017 to 2018. His responsibilities included research
-across experimental conditions through analysis on high-throughput gene expression data and development of tools that allow quick and
-easy analysis on such data.</td></tr>
-                    <tr><th>Dr. Muhammad Asif</th><th>
-                        Associate Professor/Chairman, 
-                        Department of Computer Science (National Textile University)</th></tr>
-          <tr><td style="width:30%">		
-</td><td>Muhammad Asif is Chairman at Department of Computer Science at National Textile University, Faisalabad. Before this, he was a research scholar in Computer Science and Information Management Department at Asian Institute of Technology, Thailand and received his MS and Ph.D. from AIT in 2009 and 2012 respectively on HEC foreign Scholarship. During the course of time, he was a visiting researcher at National Institute of Information Tokyo, Japan. He has worked on some projects including Air Traffic Control System of Pakistan Air force.
-</br></br>
-Currently, he is Associate Editor of a prestigious journal IEEEAccess having an Impact factor of 3.557. He is serving as a reviewer of a number of reputed journals and also authored a number of research papers in reputed journals and conferences. He is also a permanent member of Punjab Public Service Commission (PPSC) as an advisor and program evaluator at National Computing Education Accreditation Council (NCEAC) Islamabad.</td></tr>
-		                      <tr><th>Dr. Kahkeshan Hijazi</th><th>Research Scientist, Section of Computational Bio-Medicine (Boston University Medical Center)</th></tr>
-          <tr><td style="width:30%">		
-</td><td>Dr. Kahkeshan Hijazi is a Research Scientist at Section of Computational Biomedicine (CBM) Boston University Medical Center. Before this, she was serving as a Research Assistant Professor at Lahore University of Management Sciences (LUMS), Lahore, Pakistan. Prior to joining LUMS she served at the Research Center for Modeling and Simulation, National University of Sciences and Technology (NUST), Islamabad as Assistant Professor of Bioinformatics.  Dr. Hijazi obtained her Masters and PhD in Bioinformatics from Boston University, Massachusetts, USA in 2013 and 2014 respectively. Her research during her PhD was focused on developing predictors of tobacco-induced airway epithelial cell damage and the risk for having or developing tobacco-associated lung disease in humans at the Section of Computational Biomedicine at Boston University Medical Center (BUMC).  Dr. Hijazi has several awards and recognitions to her credit, some of which include: Dean list scholarship, gold medalist BS Bioinformatics, J. William Fulbright doctoral award, 2009 and a few research based awards. She has a few renowned publications to her name published in high impact journals such as Nature, Nature Scientific Reports, Am J Respir Crit Care Med and BMC Medicine. Her research interests include utilizing computational & statistical techniques for visualizing and analyzing transcriptomic data generated from high throughput technologies</td></tr>
+  </section>
 
-		</table>
-      </div>
-    </div>
-    
-    <div id="test3a-header" class="accordion_headings">Awards & Funding</div>
-    <div id="test3a-content">
-      <div class="accordion_child">
-        <h2>Regional Winner of Imagine Cup 2018</h2>
-        <p>MiCA won the regional competition of Imagine Cup 2018 organized by Microsoft Pakistan and Higher
-        Education Commission in May 2018. Imagine Cup 2018 Pakistan started with over 200 submissions initially, from which 110 projects were selected for further evaluation across Pakistan. 25 projects were selected for National Finals in Islamabad
-        and MiCA was selected as the regional winner from Lahore region.</p>
-        <h2>National Grassroots ICT 2017-2018 FYP Fund</h2>
-        <p>Ignite (National Technology Fund) sponsors hundreds of final year projects every year
-        across Pakistan to promote research and development of useful tools and technologies to support creativity and
-         innovation among undergraduate students. MiCA was successfully selected to receive a FYP fund of over 60,000 PKR to cover
-        development costs.</p>
-      </div>
-     
-    </div>
-	
-	<div id="test3z-header" class="accordion_headings">Publications</div>
-    <div id="test3z-content">
-      <div class="accordion_child">
-                <h2><a href="https://doi.org/10.1016/j.compbiomed.2019.103561">MiCA: An extended tool for microarray gene expression analysis</a></h2>
-                <p><b>For citation:</b> I. Sarfraz, M. Asif, and K. Hijazi, “MiCA: An extended tool for microarray gene expression analysis,” Comput. Biol. Med., p. 103561, Nov. 2019.</p>
+  <section id="research">
+    <h2>Research</h2>
+    <p class="lede">My objective is to build novel computational tools and methods that turn single-cell genomics data into biological discovery. Current projects:</p>
+    <div class="toolbar"><button class="chip" id="expand-all">Expand all</button><button class="chip" id="collapse-all">Collapse all</button></div>
+    <div class="projects">
+
+      <details class="project">
+        <summary><span><b>COPD and airway epithelium</b><small>Subpopulations in the bronchial epithelium of smokers with COPD</small></span></summary>
+        <div class="body">
+          <h4>Overview</h4>
+          <p>I use single-nucleus RNA-seq data from the bronchus of chronic smokers with COPD to resolve distinct cell subpopulations in the airway epithelium and relate them to smoking and disease.</p>
+          <h4>Data and methods</h4>
+          <p class="tags"><span>snuc-seq</span><span>Single-cell clustering</span><span>Airway epithelium</span></p>
+          <h4>Status</h4>
+          <p>Ongoing. Presented at ATS 2025 (San Francisco).</p>
+          <h4>Links</h4>
+          <p class="pub-links"><a href="https://www.atsjournals.org/doi/10.1164/ajrccm.2025.211.Abstracts.A2490n">ATS 2025 abstract</a></p>
+        </div>
+      </details>
+
+      <details class="project">
+        <summary><span><b>Interpretable cell identity</b><small>A Boolean-algebra method for identifying cell-identity markers</small></span></summary>
+        <div class="body">
+          <h4>Overview</h4>
+          <p>I'm developing an interpretable alternative for finding markers that define cell identities, based on Boolean algebra, so that marker rules are explicit and easy to inspect.</p>
+          <h4>Data and methods</h4>
+          <p class="tags"><span>Boolean algebra</span><span>Marker identification</span><span>Single-cell data</span></p>
+          <h4>Status</h4>
+          <p>In development.</p>
+        </div>
+      </details>
+
+      <details class="project">
+        <summary><span><b>Metadata standards</b><small>MAMS for harmonized, reproducible single-cell data</small></span></summary>
+        <div class="body">
+          <h4>Overview</h4>
+          <p>MAMS (matrix and analysis metadata standards) harmonizes metadata in single-cell data so that results are easier to reproduce, share and reuse across tools.</p>
+          <h4>Data and methods</h4>
+          <p class="tags"><span>Metadata standards</span><span>Reproducibility</span><span>Interoperability</span></p>
+          <h4>Status</h4>
+          <p>Published in Genome Biology, 2024 (first author).</p>
+          <h4>Links</h4>
+          <p class="pub-links"><a href="https://doi.org/10.1186/s13059-024-03349-w">Paper</a></p>
+        </div>
+      </details>
+
+      <details class="project">
+        <summary><span><b>Long-read and multiome</b><small>ONT long reads with 10x multiome in lung cancer</small></span></summary>
+        <div class="body">
+          <h4>Overview</h4>
+          <p>A pilot study that characterizes transcriptional programs in individual cells from Oxford Nanopore long-read data, and dissects the upstream epigenetic features using 10x multiome data in lung cancer.</p>
+          <h4>Data and methods</h4>
+          <p class="tags"><span>ONT long reads</span><span>10x multiome</span><span>Lung cancer</span></p>
+          <h4>Status</h4>
+          <p>Pilot study.</p>
+        </div>
+      </details>
+
+      <details class="project">
+        <summary><span><b>Spatial transcriptomics</b><small>Spatial co-expression programs in Stereo-seq data with Giotto Suite</small></span></summary>
+        <div class="body">
+          <h4>Overview</h4>
+          <p>I identify spatially co-expressed programs in ultra-resolved spatial transcriptomics data, working toward a unified framework for the layers and dynamics of spatial co-expression.</p>
+          <h4>Data and methods</h4>
+          <p class="tags"><span>Stereo-seq</span><span>Giotto Suite</span><span>Spatial co-expression</span></p>
+          <h4>Status</h4>
+          <p>Presented at ISMB/ECCB 2023 (Lyon). Contributor to the Giotto Suite paper in Nature Methods, 2025.</p>
+          <h4>Links</h4>
+          <p class="pub-links"><a href="https://www.hitseq.org/abstracts/abstracts-2023.pdf">ISMB/ECCB abstract</a><a href="https://doi.org/10.1038/s41592-025-02817-w">Giotto Suite paper</a></p>
+        </div>
+      </details>
 
     </div>
-	
-	</div>
-    
-    
-    <div id="test3s-header" class="accordion_headings">System Requirements</div>
-    <div id="test3s-content">
-      <div class="accordion_child">
-        <p>MiCA uses a large number of published R libraries to support its backend processing & calculations
-        for analysis. Therefore, please make sure that <a href="https://cran.r-project.org/bin/windows/base/old/3.4.4/">R version 3.4.4</a> is installed before running the application.</p>
-         <ul>
-        <li>Microsoft Windows Operating System 7 or above</li>
-        <li>Dual core processor 1.6GHz+ (capable of running modern x64 applications)</li>
-        <li>1024 x 768 or above resolution</li>
-        <li>Minimum 4GB of memory (8GB recommended)</li>
-        <li>Minimum 100MB of disk space (1-2GB recommended for storing raw expression files)</li>
-        <li>Active internet connection</li>
-        <li>R version 3.4.4</li>
-                <li>RTools version 35</li>
+  </section>
 
-      </ul>
-      </div>
-     
-    </div>
-    
-    <div id="test3-header" class="accordion_headings">Downloads</div>
-    <div id="test3-content">
-      <div class="accordion_child">
-          <h2><b>MiCA v1.12 Complete Package (includes R 3.4.4, RTools 35 & R Libraries)</b></h2>
-        <ul>
-          <li><a href="downloads/MiCA_1_1_2_setup.exe">MiCA_1_1_2_setup.exe</a></li>
-        </ul>
-       
-        
-        <h2>User Manual</h2>
-        <ul>
-          <li><a href="downloads/MiCA_USER_MANUAL_1_2.pdf">MiCA_USER_MANUAL_1_2.pdf</a></li>
-        </ul>
-		
-	
+  <section id="publications">
+    <h2>Publications</h2>
 
-      </div>
-    </div>
-	
-    <div id="test4-header" class="accordion_headings">Contact Us</div>
-    <div id="test4-content">
-      <div class="accordion_child">
-        <p><b>Irzam Sarfraz</b>
-		</br>Department of Computer Science
-		</br>National Textile University
-		</br>Faisalabad, Pakistan</p>
+    <ol class="pubs">
+      <li class="pub">
+        <div class="venue">Nature Methods<br>2025</div>
+        <div>
+          <p class="title">Giotto Suite: a multiscale and technology-agnostic spatial multiomics analysis ecosystem</p>
+          <p class="authors">Chen, J. G., Chávez-Fuentes, J. C., O'Brien, M., Xu, J., Ruiz, E. C., Wang, W., Amin, I., Sheridan, J. P., Shin, S. C., Hasyagar, S. V., <b>Sarfraz, I.</b>, et al., Yuan, G.-C., Dries, R.</p>
+          <p class="pub-links"><a href="https://doi.org/10.1038/s41592-025-02817-w">DOI</a></p>
+        </div>
+      </li>
 
+      <li class="pub">
+        <div class="venue">Genome Biology<br>2024</div>
+        <div>
+          <p class="title">MAMS: matrix and analysis metadata standards to facilitate harmonization and reproducibility of single-cell data</p>
+          <p class="authors"><b>Sarfraz, I.</b>, Wang, Y., Shastry, A., Teh, W. K., Sokolov, A., Herb, B. R., Creasy, H. H., Virshup, I., Dries, R., Degatano, K., Mahurkar, A., Schnell, D. J., Madrigal, P., Hilton, J., Gehlenborg, N., Tickle, T., Campbell, J. D.</p>
+          <p class="pub-links"><a href="https://doi.org/10.1186/s13059-024-03349-w">DOI</a></p>
+        </div>
+      </li>
 
-				
-				<p>Email: <a href="mailto: irzam9095@gmail.com">irzam9095@gmail.com</a></p>
-        
-      </div>
-    </div>
-  </div>
-  <div id="footer">
-    <p><a href="http://ntu.edu.pk/dcs.php">&copy; DEPARTMENT OF COMPUTER SCIENCE (NATIONAL TEXTILE UNIVERSITY)</a> | <a href="http://www.html5webtemplates.co.uk">Free CSS Templates</a>| Last Updated: 05 March 2020</p>
-  </div>
+      <li class="pub">
+        <div class="venue">Patterns<br>2023</div>
+        <div>
+          <p class="title">Interactive analysis of single-cell data using flexible workflows with SCTK2</p>
+          <p class="authors">Wang, Y., <b>Sarfraz, I.</b>, Pervaiz, N., Hong, R., Koga, Y., Akavoor, V., Cao, X., Alabdullatif, S., Zaib, S. A., Wang, Z., Jansen, F., Yajima, M., Johnson, W. E., Campbell, J. D.</p>
+          <p class="pub-links"><a href="https://doi.org/10.1016/j.patter.2023.100814">DOI</a></p>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="venue">Nature Communications<br>2022</div>
+        <div>
+          <p class="title">Comprehensive generation, visualization, and reporting of quality control metrics for single-cell RNA sequencing data</p>
+          <p class="authors">Hong, R., Koga, Y., Bandyadka, S., Leshchyk, A., Wang, Y., Akavoor, V., Cao, X., <b>Sarfraz, I.</b>, Wang, Z., Alabdullatif, S., Jansen, F., Yajima, M., Johnson, W. E., Campbell, J. D.</p>
+          <p class="pub-links"><a href="https://doi.org/10.1038/s41467-022-29212-9">DOI</a></p>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="venue">Bioinformatics<br>2021</div>
+        <div>
+          <p class="title">ExperimentSubset: an R package to manage subsets of Bioconductor Experiment objects</p>
+          <p class="authors"><b>Sarfraz, I.</b>, Asif, M., Campbell, J. D.</p>
+          <p class="pub-links"><a href="https://doi.org/10.1093/bioinformatics/btab179">DOI</a></p>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="venue">Comput. Biol. Med.<br>2019</div>
+        <div>
+          <p class="title">MiCA: An extended tool for microarray gene expression analysis</p>
+          <p class="authors"><b>Sarfraz, I.</b>, Asif, M., Hijazi, K.</p>
+          <p class="pub-links"><a href="https://doi.org/10.1016/j.compbiomed.2019.103561">DOI</a></p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="talks">
+    <h2>Conference presentations</h2>
+    <ul class="news">
+      <li><time>May 2025</time> <span><b>Keratinizing basal cells and peri-goblet cells are associated with smoking and COPD in the bronchial epithelium.</b> ATS 2025, San Francisco, USA. <a href="https://www.atsjournals.org/doi/10.1164/ajrccm.2025.211.Abstracts.A2490n">Abstract</a></span></li>
+      <li><time>Jul 2023</time> <span><b>Developing a unified framework to identify the layers and dynamics of spatial co-expression programs in ultra-resolved spatial data.</b> ISMB/ECCB, Lyon, France. <a href="https://www.hitseq.org/abstracts/abstracts-2023.pdf">Abstract</a></span></li>
+      <li><time>Aug 2021</time> <span><b>ExperimentSubset: an R package to manage subsets of Bioconductor Experiment objects.</b> BioC2021 Virtual Conference. <a href="https://youtu.be/BXX-Q7HosnM?t=1402">Video</a> · <a href="https://f1000research.com/slides/10-727">Slides</a></span></li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Education &amp; experience</h2>
+    <h3>Education</h3>
+    <ul class="tl">
+      <li><span class="logo" aria-hidden="true"><img src="assets/logos/bu.png" alt="" onerror="this.remove()"><em>BU</em></span><time>2022 – 2027<br>(expected)</time><span><b>PhD in Bioinformatics</b>, Boston University, Boston, USA</span></li>
+      <li><span class="logo" aria-hidden="true"><img src="assets/logos/bu.png" alt="" onerror="this.remove()"><em>BU</em></span><time>2022 – 2024</time><span><b>MS in Bioinformatics</b>, Boston University, Boston, USA</span></li>
+      <li><span class="logo" aria-hidden="true"><img src="assets/logos/ntu.png" alt="" onerror="this.remove()"><em>NTU</em></span><time>2019 – 2021</time><span><b>MS in Computer Science</b>, National Textile University, Faisalabad, Pakistan.<br>Thesis: a Bioconductor data container to efficiently manage subsets of scRNA-seq data (ExperimentSubset).</span></li>
+      <li><span class="logo" aria-hidden="true"><img src="assets/logos/ntu.png" alt="" onerror="this.remove()"><em>NTU</em></span><time>2014 – 2018</time><span><b>BS in Computer Science</b>, National Textile University, Faisalabad, Pakistan.<br>Final-year project: MiCA, an interactive tool for microarray gene expression analysis.</span></li>
+    </ul>
+    <h3 style="margin-top:1.4em">Research and teaching</h3>
+    <ul class="tl">
+      <li><span class="logo" aria-hidden="true"><img src="assets/logos/bu.png" alt="" onerror="this.remove()"><em>BU</em></span><time>2019 – 2022</time><span><b>Bioinformatics Analyst (remote)</b>, Campbell Lab, Boston University School of Medicine. Developed the <em>singleCellTK</em> toolkit and the ExperimentSubset data container; analyzed repetitive elements in TCGA lung adenocarcinoma RNA-seq data.</span></li>
+      <li><span class="logo" aria-hidden="true"><img src="assets/logos/govt.png" alt="" onerror="this.remove()"><em>GMDC</em></span><time>2019</time><span><b>Visiting Lecturer</b>, Government Municipal Degree College, Faisalabad, Pakistan. Taught computer science courses to undergraduates.</span></li>
+      <li><span class="logo" aria-hidden="true"><img src="assets/logos/lums.png" alt="" onerror="this.remove()"><em>LUMS</em></span><time>2017 – 2018</time><span><b>Research Intern</b>, Computational Genomics &amp; Systems Biology Lab, Lahore University of Management Sciences. Built a microarray analysis tool and analyzed breast cancer GEO datasets.</span></li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      Email: isarfraz [at] bu [dot] edu<br>
+      <a href="https://github.com/irzamsarfraz">github.com/irzamsarfraz</a> ·
+      <a href="https://www.linkedin.com/in/irzam-sarfraz-b1b34810b/">LinkedIn</a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Irzam Sarfraz · Hosted on GitHub Pages</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
